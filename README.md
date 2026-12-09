@@ -64,3 +64,13 @@ Para melhor exibição, foi colocado uma caixa de mensagem (Toast) para exibir o
 <a href="https://github.com/Gabrie2121">Gabriel Miranda<a><br />
 <a href="https://github.com/Carlos3108">Carlos Silva<a><br />
 <a href="https://github.com/MatFoxDie">Matheus Soares Camacho<a><br />
+
+## Sobre o projeto
+
+Exercício Android de pedra, papel e tesoura registrado em outubro de 2021. O foco é praticar a interface e a lógica de escolha e resultado do jogo.
+
+- Android SDK de compilação e alvo: 30. SDK mínimo: 24.
+- Dependências de interface: AndroidX AppCompat, Material Components e ConstraintLayout.
+- O módulo principal é `app`, com configuração em `app/build.gradle`.
+
+Para explorar o projeto, abra a pasta no Android Studio e sincronize o Gradle. A compatibilidade com versões recentes do Android Studio e do JDK não foi testada nesta revisão. Os créditos originais acima foram mantidos.
